@@ -1,0 +1,6 @@
+{
+  "name": "SmartReceipt AI",
+  "description": "Local-first, privacy-focused receipt intelligence, survey discovery and automation, rewards wallet, and purchase analytics platform.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
